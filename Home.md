@@ -1,1 +1,1 @@
-Welcome to the TUSBAD_Prototype wiki!
+仕様忘備録
