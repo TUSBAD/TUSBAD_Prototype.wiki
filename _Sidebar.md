@@ -1,4 +1,2 @@
-- [テスト1]()
-    - [テスト1-1]()
-    - [テスト1-2]()  
-- [テスト2]()
+- [モブ目録：目次](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E3%83%A2%E3%83%96%E7%9B%AE%E9%8C%B2%EF%BC%9A%E7%9B%AE%E6%AC%A1) 
+- [アイテム目録：目次]()
