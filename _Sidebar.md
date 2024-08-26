@@ -15,6 +15,7 @@
 * [世界観設定系]()
   * [各世界の設定](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E5%90%84%E4%B8%96%E7%95%8C%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%BE%E3%81%A8%E3%82%81)
   * [各守護者の設定]()
+  * [ストーリー時系列]()
 * [コマンド解説]()
   * [コマンド知識](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AF%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%93%E3%81%86%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E7%9F%A5%E8%AD%98)
   * [コマンドTier](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89tierList)
